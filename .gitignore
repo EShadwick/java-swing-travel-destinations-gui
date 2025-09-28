@@ -1,0 +1,40 @@
+### IDEs ###
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Eclipse / NetBeans (ok to keep)
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### Build outputs ###
+out/
+build/
+target/
+# (keep your resources — do NOT ignore src/resources/)
+
+### OS junk ###
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+desktop.ini
+
+### Logs ###
+*.log
